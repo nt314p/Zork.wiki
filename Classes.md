@@ -34,7 +34,7 @@ A Location has two components, a Coordinate, and a String that holds the name of
 A Link contains two Locations. Its purpose is to link (ha!) maps together. If the Player is at one of the mentioned locations, it can have the option to move to the other location, even if it is on another map. It also has a property that determines whether or not the Player can move back to the other location (bidirectional, or in a single direction).
 
 ## Place
-Place is a subclass of Item. Places have a new property that maps did not have, a Location. This means that Places can be "found" using their location.
+Place is a subclass of Item. Places have a new property that maps did not have, a Location. This means that Places can be "found" using their location. Place is abstract, however all of its subclasses except Side can be instantiated. Due to polymorphism, this allows for Walls, Openings, Doors, and Rooms to all be stored in the map, using a 3D array of Places.
 
 ## Side
 A Side is a subclass of Place. It has a new property, a boolean (isExit) that determines if the side is an exit or not. Only if the Side is an exit, players/things can move through the Side. However, Side is an abstract class, which means that it cannot be instantiated. To be useful, Side has additional subclasses which can be instantiated.
