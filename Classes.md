@@ -1,5 +1,5 @@
 ## Item 
-Every item (ha!) used the game is-an Item.
+Every item (ha!) used the game is an Item.
 Items have a name, weight, and a HashMap of descriptions.
 Why a HashMap?
 A HashMap is used to store the descriptions because items can have multiple descriptions, not just one.
@@ -19,4 +19,4 @@ In each map, we used a 3D array of Places to represent our game space. To access
 A location has two components, a Coordinate, and a String that holds the name of the map that the coordinate is found under. A Location can now fully define a Place in the game space, by first pointing to a specific map, and then a coordinate inside that map.
 
 ## Place
-Place is a subclass of Item. Places have a new property that maps did not have, a Location. This 
+Place is a subclass of Item. Places have a new property that maps did not have, a Location. This means that Places can be "found" using their location. 
