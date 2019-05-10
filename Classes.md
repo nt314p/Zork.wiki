@@ -1,12 +1,12 @@
 ## Item 
-Every item (ha!) used the game is an Item.
+Every item or object used the game is an Item.
 Items have a name, weight, and a HashMap of descriptions.
 Why a HashMap?
 A HashMap is used to store the descriptions because items can have multiple descriptions, not just one.
 Read more on HashMaps [here](https://www.w3schools.com/java/java_hashmap.asp).
 
 ## Key
-A Key is a subclass of Item. They have a String code, which allows the pairing between a lockable Door and its respective Key.
+A Key is a subclass of Item. They have a String code, which allows a relation between a lockable Door and its respective Key.
 
 ## Inventory
 An inventory is an ArrayList of Items. The class also contains several helpful methods for manipulating Inventories.
@@ -28,7 +28,10 @@ The coordinate class is a simple class that has a x, y, and z variables to repre
 In each map, we used a 3D array of Places to represent our game space. To access any Place, we use a Coordinate.
 
 ## Location
-A location has two components, a Coordinate, and a String that holds the name of the map that the coordinate is found under. A Location can now fully define a Place in the game space, by first pointing to a specific map, and then a coordinate inside that map.
+A Location has two components, a Coordinate, and a String that holds the name of the map that the coordinate is found under. A Location can now fully define a Place in the game space, by first pointing to a specific map, and then a coordinate inside that map.
+
+## Link
+A Link contains two Locations. Its purpose is to link (ha!) maps together. If the Player is at one of the mentioned locations, it can have the option to move to the other location, even if it is on another map. It also has a property that determines whether or not the Player can move back to the other location (bidirectional, or in a single direction).
 
 ## Place
 Place is a subclass of Item. Places have a new property that maps did not have, a Location. This means that Places can be "found" using their location.
