@@ -19,4 +19,16 @@ In each map, we used a 3D array of Places to represent our game space. To access
 A location has two components, a Coordinate, and a String that holds the name of the map that the coordinate is found under. A Location can now fully define a Place in the game space, by first pointing to a specific map, and then a coordinate inside that map.
 
 ## Place
-Place is a subclass of Item. Places have a new property that maps did not have, a Location. This means that Places can be "found" using their location. 
+Place is a subclass of Item. Places have a new property that maps did not have, a Location. This means that Places can be "found" using their location.
+
+## Side
+A Side is a subclass of Place. It has a new property, a boolean (isExit) that determines if the side is an exit or not. Only if the Side is an exit, players/things can move through the Side. However, Side is an abstract class, which means that it cannot be instantiated. To be useful, Side has additional subclasses which can be instantiated.
+
+## Wall
+Wall is a subclass of Side. It's isExit is set to false.
+
+## Opening
+Opening is a subclass of Side. It's isExit is set to true.
+
+## Door
+Door is a subclass of Side. It's isExit boolean can be changed based on if the door is open or closed. Doors can also be lockable. If they are lockable, they also have a Key variable, which can unlock/lock the door.
