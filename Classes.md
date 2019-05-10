@@ -5,6 +5,18 @@ Why a HashMap?
 A HashMap is used to store the descriptions because items can have multiple descriptions, not just one.
 Read more on HashMaps [here](https://www.w3schools.com/java/java_hashmap.asp).
 
+## Key
+A Key is a subclass of Item. They have a String code, which allows the pairing between a lockable Door and its respective Key.
+
+## Inventory
+An inventory is an ArrayList of Items. The class also contains several helpful methods for manipulating Inventories.
+
+## Character
+A Character is a subclass of Item. They have an inventory, and health, food, and water values. They also have a Location, which is mentioned below. Characters in game are NPCs or non-player characters. They have the ability to move around based on predefined parameters, and they can also be interacted with by the Player.
+
+## Player
+A Player is a subclass of Character. Their movement is controlled based on input via the console. They have the ability to interact with Items inside Rooms, including the ability to add and remove Items from their inventory. They can also use Keys to unlock/lock Doors.
+
 # Map Related
 
 Zork must be played on a map, the game space, which holds certain map components such as rooms, items, characters, etc. Our game is played on a 3D grid. This conveniently allows for the use of a coordinate system to access the places, rooms, and other things inside our map. Due to the possible complexity of the Zork game space, multiple maps can be created to provide a modular approach to map making. However, with multiple maps, we can no longer reference a Place inside a map using its coordinates (x, y, z) alone. This requires the creation of a new class, namely a Location.
@@ -32,3 +44,6 @@ Opening is a subclass of Side. It's isExit is set to true.
 
 ## Door
 Door is a subclass of Side. It's isExit boolean can be changed based on if the door is open or closed. Doors can also be lockable. If they are lockable, they also have a Key variable, which can unlock/lock the door.
+
+## Room
+Room is a subclass of Place. It has a new property, an Inventory. This allows the Room to store not only Items, but also Characters and Players because they are subclasses of Items (yay polymorphism).
