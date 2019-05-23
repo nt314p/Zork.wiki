@@ -117,6 +117,7 @@ The locked value is optional, its default is false. The code value is optional, 
 ## Map Related
 ### Map
 The map name on the file does not need to match the map name, however, the map name inside the JSON is the one to reference. The file name is irrelevant, but name it something useful. All defaults are optional.
+
 File name: `[map name].json`
 ``` JSON
 {
@@ -138,6 +139,7 @@ File name: `[map name].json`
 }
 ```
 ### Phase
+File name: `[phase name].json`
 ``` JSON
 {
   "name": "Phase One",
@@ -153,6 +155,23 @@ File name: `[map name].json`
     {"[map name]"},
     {"[map name]"},
     {"[map name]"}
+  ]
+}
+```
+## Game
+The phases should be loaded in their correct order.
+
+File name: `game.json`
+``` JSON
+{
+  "playerStart": {
+    "map":"[map name]",
+    "coords": "x,y,z"
+  },
+  "phases": [
+    "[phase name one]",
+    "[phase name two]",
+    "[phase name three]"
   ]
 }
 ```
