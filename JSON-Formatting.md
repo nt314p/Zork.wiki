@@ -138,26 +138,6 @@ File name: `[map name].json`
   ]
 }
 ```
-### Phase
-File name: `[phase name].json`
-``` JSON
-{
-  "name": "Phase One",
-  "checkpoint": {
-    "map": "Ice Ice Baby",
-    "coords": "4.5,8.5,0.5"
-  },
-  "endpoint": {
-    "map": "Ice Ice Baby",
-    "coords": "1.5,1.5,0.5"
-  },
-  "maps": [
-    {"[map name]"},
-    {"[map name]"},
-    {"[map name]"}
-  ]
-}
-```
 ## Game
 The phases should be loaded in their correct order.
 
