@@ -1,5 +1,13 @@
 ***we cut this down bigtime
 
+
+Phase 1
+--------
+Crash land to moon
+
+Phase 2
+-------
+Traverse the moon, fix the rocket
 Icy poles:  Step 1
 	- Has the rover that allows you to go everywhere
 	- The rover has AUTOPILIOT
@@ -16,7 +24,7 @@ Mountains:  Step 3
 	- Docking port is there and a battery for the rocket
 	- You can also take tons of other items (too much to carry)
 
-Unfinished base: Step 3
+Unfinished base: Step 4
 	- Needs a rover to visit
 	- Finds sarcastic robot assistant AI.
 	- Rocket is at unfinished base, but you can't see it until you arrive at the unfinished base
@@ -33,13 +41,6 @@ INVENTORY:
 	- Rover (200 kg)
 
 
-Phase 1
---------
-Crash land to moon
-
-Phase 2
--------
-Traverse the moon, fix the rocket
 
 Phase 3
 -----------
